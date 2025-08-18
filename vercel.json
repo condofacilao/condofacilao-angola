@@ -1,6 +1,9 @@
 {
   "version": 2,
-  "name": "condofacil-landing"
+  "name": "condofacil-landing",
+  "redirects": [
+    { "source": "/", "destination": "/pt-AO/", "permanent": false }
+  ]
 }
     }
   ],
