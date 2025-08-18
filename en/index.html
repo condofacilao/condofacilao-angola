@@ -1,30 +1,168 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EasyCondo — English</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EasyCondo — Condo Management</title>
+<meta name="description" content="Simple condo management for Angola. Local payments (MCX, Unitel Money), PDF reports and optional WhatsApp support.">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:title" content="EasyCondo — Condo Management">
+<meta property="og:description" content="Simple condo management for Angola. Local payments (MCX, Unitel Money), PDF reports and optional WhatsApp support.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/favicon.png">
 <style>
-:root{--bg:#0f172a;--fg:#0b1022;--text:#e5e7eb;--muted:#94a3b8;--card:#111827;--border:#334155;--btn:#1f2937;--brand:#2563eb}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;background:linear-gradient(180deg,var(--fg),var(--bg));color:var(--text)}
-.wrap{max-width:1100px;margin:0 auto;padding:24px}header{display:flex;justify-content:space-between;align-items:center;padding:32px 0 24px}
-.logo{display:flex;align-items:center;gap:12px}.badge{width:40px;height:40px;border-radius:10px;background:#fff;color:#000;display:grid;place-items:center;font-weight:800}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}.hero h1{margin:0 0 10px}.btn{background:var(--brand);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none}
-.panel{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-@media(max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
+:root{
+  --bg:#0f172a; --fg:#0b1022; --brand:#2563eb; --brand-2:#16a34a; --accent:#f59e0b;
+  --text:#e5e7eb; --muted:#94a3b8; --card:#111827; --chip:#1f2937; --border:#334155
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial,'Noto Sans','Liberation Sans',sans-serif;
+     background:linear-gradient(180deg,var(--fg),var(--bg));color:var(--text)}
+.wrap{max-width:1100px;margin:0 auto;padding:24px}
+header{padding:28px 0 18px;display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-badge{width:40px;height:40px;border-radius:10px;background:#fff;color:#000;display:grid;place-items:center;font-weight:800}
+nav a{color:#cbd5e1;text-decoration:none;margin-left:16px;font-size:14px}
+nav a:hover{text-decoration:underline;color:#fff}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;padding:8px 0 24px}
+.hero h1{font-size:40px;line-height:1.1;margin:0 0 10px}
+.hero p{color:#d1d5db;font-size:18px;margin:0 0 16px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:10px}
+.btn{padding:12px 18px;border-radius:12px;border:1px solid var(--border);cursor:pointer;background:var(--chip);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.btn.primary{background:var(--brand);border-color:transparent}
+.btn.secondary{background:var(--brand-2);border-color:transparent}
+.btn.ghost{background:transparent}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.chip{padding:6px 10px;border:1px solid var(--border);border-radius:999px;font-size:12px;color:#e2e8f0;background:var(--chip)}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px}
+.mock{border-radius:18px;border:1px dashed var(--border);padding:20px;min-height:240px;display:grid;place-items:center;color:#a1a1aa}
+.section{margin:40px 0}
+.section h2{font-size:26px;margin:0 0 12px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid-2{display:grid;grid-template-columns:repeat(2,11fr);gap:18px}
+.plan{background:var(--card);border:1px solid var(--border);padding:18px;border-radius:16px}
+.plan h3{margin:0 0 8px}
+.price{font-size:24px;font-weight:800;margin-bottom:6px}
+.list{margin:10px 0;padding-left:18px}
+.list li{margin:6px 0}
+.badge{display:inline-block;padding:4px 8px;border-radius:999px;background:var(--accent);color:#111827;font-weight:700;font-size:12px}
+footer{border-top:1px solid var(--border);margin-top:40px;padding:24px 0;color:#cbd5e1;font-size:14px}
+a{color:#93c5fd}
+.pay-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.pay-badges .chip{background:#0b1224}
+.legal a{color:#cbd5e1}
+@media (max-width: 900px){
+  .hero{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .grid-2{grid-template-columns:1fr}
+}
 </style>
-<body><div class="wrap">
-<header><div class="logo"><div class="badge">X34</div><h1>CondoFácil / EasyCondo</h1></div></header>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo"><div class="logo-badge">X34</div><div>CondoFácil <span style="color:#93c5fd;font-weight:600">/ EasyCondo</span></div></div>
+  <nav><a href="#features">Features</a><a href="#plans">Plans</a><a href="#payments">Payments</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+</header>
 <section class="hero">
   <div>
-    <h1>English</h1>
-    <p>Local payments (MULTICAIXA Express, Unitel Money), PDF reports and optional WhatsApp support.</p>
-    <p><a class="btn" href="https://chat.whatsapp.com/Bhg2RNe2cvv8dehP89ORIi" target="_blank" rel="noopener">Support Group (WhatsApp)</a></p>
-    <div class="panel"><strong>Plans (AOA):</strong>
-      <ul>
-        <li>Free (up to 5) — 0.00 AOA</li>
-        <li>Up to 60 — 9,900.00 AOA/mo · 99,900.00 AOA/yr</li>
-        <li>Up to 120 — 12,990.00 AOA/mo · 129,990.00 AOA/yr</li>
-      </ul>
+    <h1>Simple, transparent condo management — in Kwanza (AOA)</h1>
+    <p>Payments with receipts, monthly/annual PDF reports, emergency contacts and optional WhatsApp support.</p>
+    <div class="cta">
+      <a class="btn primary" href="#" title="Coming soon on Google Play">Get it on Android</a>
+      <a class="btn secondary" href="#" title="Coming soon on the App Store">Get it on iOS</a>
+      <a class="btn" href="https://chat.whatsapp.com/Bhg2RNe2cvv8dehP89ORIi" target="_blank" rel="noopener">Support Group (WhatsApp)</a>
+    </div>
+    <div id="payments" class="panel">
+      <strong>Local methods (Angola):</strong>
+      <div class="pay-badges"><span class="chip">MULTICAIXA Express</span><span class="chip">Unitel Money</span><span class="chip">Reference (ProxyPay)</span></div>
+      <div class="chips"><span class="chip">AOA by default</span><span class="chip">USD optional</span><span class="chip">Automatic activation</span></div>
     </div>
   </div>
-  <div class="panel">App preview (illustration)</div>
+  <div class="mock">App preview (illustration)</div>
 </section>
-<p style="color:#94a3b8">English variant.</p>
-</div></body></html>
+<section id="features" class="section">
+  <h2>Main features</h2>
+  <div class="grid-3">
+    <div class="panel"><h3>Payments + Receipts</h3><p>Residents attach PDF/image; balance updates automatically.</p></div>
+    <div class="panel"><h3>PDF Reports</h3><p>Monthly (general + statements) and Annual/General.</p></div>
+    <div class="panel"><h3>Urgent & News</h3><p>Up to 30 urgent notes and 50 news posts, with moderation and comments.</p></div>
+    <div class="panel"><h3>Customization</h3><p>Rename items, reorder buttons, change colors and create local modules.</p></div>
+    <div class="panel"><h3>WhatsApp Support (optional)</h3><p>Dedicated button opens the official support group.</p></div>
+    <div class="panel"><h3>Security</h3><p>TLS in transit, encryption at rest, role‑based access and audit logs.</p></div>
+  </div>
+</section>
+<section id="plans" class="section">
+  <h2>Plans & Pricing (AOA)</h2>
+
+<div class="grid-3">
+  <div class="plan">
+    <span class="badge">Grátis</span>
+    <h3>Até 5 residências</h3>
+    <div class="price">0,00 AOA/mês</div>
+    <ul class="list">
+      <li>Pagamentos + comprovativos</li>
+      <li>Relatórios em PDF</li>
+      <li>Até 5 unidades</li>
+    </ul>
+    <a class="btn" href="#">Começar</a>
+  </div>
+  <div class="plan" style="border-color:#3b82f6">
+    <span class="badge">Recomendado</span>
+    <h3>Até 60 residências</h3>
+    <div class="price">Mensal: 9.900,00 AOA</div>
+    <div class="price" style="font-size:16px;font-weight:700">Anual: 99.900,00 AOA</div>
+    <ul class="list">
+      <li>Todas as funcionalidades</li>
+      <li>Suporte padrão</li>
+      <li>Pagamentos locais (MCX/Unitel)</li>
+    </ul>
+    <a class="btn primary" href="#">Subscrever</a>
+  </div>
+  <div class="plan">
+    <h3>Até 120 residências</h3>
+    <div class="price">Mensal: 12.990,00 AOA</div>
+    <div class="price" style="font-size:16px;font-weight:700">Anual: 129.990,00 AOA</div>
+    <ul class="list">
+      <li>Funcionalidades do plano 60</li>
+      <li>Suporte 24h</li>
+      <li>Descontos em planos anuais</li>
+    </ul>
+    <a class="btn" href="#">Subscrever</a>
+  </div>
+</div>
+<p style="color:#cbd5e1;margin-top:10px">* Cobrança em AOA (Kwanza). USD opcional para compras internacionais. Ativação automática após confirmação de pagamento.</p>
+
+</section>
+<section id="faq" class="section">
+  <h2>FAQ</h2>
+  <div class="grid-2">
+    <div class="panel"><h3>Is the app free?</h3><p>Free download. Paid plans unlock more units and extended support.</p></div>
+    <div class="panel"><h3>How do I pay in Angola?</h3><p>In AOA via MULTICAIXA Express, Unitel Money or Reference (ProxyPay). Automatic activation.</p></div>
+    <div class="panel"><h3>WhatsApp support?</h3><p>Optional. Invite link. Official history remains in-app.</p></div>
+    <div class="panel"><h3>Can I disable ads?</h3><p>Yes. Opt‑in/out with category choices and favorites.</p></div>
+  </div>
+</section>
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <div class="panel">
+    <p>Email: <a href="mailto:support@condofacil.app">support@condofacil.app</a> · WhatsApp (group): <a href="https://chat.whatsapp.com/Bhg2RNe2cvv8dehP89ORIi" target="_blank" rel="noopener">join</a></p>
+    <p>Luanda, Angola</p>
+  </div>
+</section>
+<section id="privacy" class="section">
+  <h2>Privacy Policy (summary)</h2>
+  <div class="panel"><p>We collect account data, receipts and preferences. Used for condo management, reports and support. Sensitive data is encrypted; access is controlled. Full text will be published in-app and on the site.</p></div>
+</section>
+<section id="terms" class="section">
+  <h2>Terms of Use (summary)</h2>
+  <div class="panel"><p>Defines eligibility, permitted use, liability limits and subscription/payment conditions. Full text will be published in-app and on the site.</p></div>
+</section>
+<footer class="legal">
+  <div>© <span id="year"></span> CondoFácil / EasyCondo</div>
+  <div><a href="#politica">Política de Privacidade</a> · <a href="#termos">Termos de Uso</a></div>
+</footer>
+</div>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body></html>
