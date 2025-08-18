@@ -1,10 +1,10 @@
 {
   "version": 2,
   "name": "condofacil-landing",
-  "builds": [
-    {
-      "src": "index.html",
-      "use": "@vercel/static"
+  "redirects": [
+    { "source": "/", "destination": "/pt-AO/", "permanent": false }
+  ]
+}
     }
   ],
   "routes": [
