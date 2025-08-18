@@ -2,15 +2,10 @@
   "version": 2,
   "name": "condofacil-landing",
   "redirects": [
-    { "source": "/", "destination": "/pt-AO/", "permanent": false }
-  ]
-}
-    }
-  ],
-  "routes": [
     {
-      "src": "/(.*)",
-      "dest": "/$1"
+      "source": "/",
+      "destination": "/pt-AO/",
+      "permanent": false
     }
   ]
 }
